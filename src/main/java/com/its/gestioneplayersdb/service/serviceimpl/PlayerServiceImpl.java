@@ -74,7 +74,7 @@ public class PlayerServiceImpl implements PlayerService {
             return "Player eliminato con successo.";
         } else {
             return "Id Persona non presente.";
-        }return "";
+        }
     }
 
 }
